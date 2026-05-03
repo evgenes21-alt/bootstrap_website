@@ -2,7 +2,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 import urllib.parse
 
 hostName = "localhost" # Адрес для доступа по сети
-serverPort = 8080 # Порт для доступа по сети
+serverPort = 8080 # Порт для доступа по сети интернет
 
 class ContactHandler(BaseHTTPRequestHandler):
     def do_GET(self):
