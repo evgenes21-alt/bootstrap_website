@@ -1,7 +1,7 @@
 from http.server import HTTPServer, BaseHTTPRequestHandler
 import urllib.parse
 
-hostName = "localhost" # Адрес для доступа по сети
+hostName = "localhost" # Адрес для доступа по сети интернет
 serverPort = 8080 # Порт для доступа по сети интернет
 
 class ContactHandler(BaseHTTPRequestHandler):
