@@ -1,0 +1,10 @@
+/* styles.css */
+p {
+    color: red;
+}
+.highlight {
+    background-color: green;
+}
+#main-header {
+    font-size: 30px;
+}
